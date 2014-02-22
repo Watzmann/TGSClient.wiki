@@ -8,4 +8,4 @@ Take part in documentation all around setup and implementation and discuss techn
 
 ### Setup
 
-[setup](kkk) - A guide how to quickly setup a client of your own.
+[[setup|setup]] - A guide how to quickly setup a client of your own.
